@@ -1,0 +1,23 @@
+{
+  "name": "proyecto_sem_11",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Velsandiego/Proyecto_Sem_11.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Velsandiego/Proyecto_Sem_11/issues"
+  },
+  "homepage": "https://github.com/Velsandiego/Proyecto_Sem_11#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
